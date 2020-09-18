@@ -7,4 +7,4 @@ Any member of the community is welcome to contribute. If you would like to add s
 # Common questions and answers
 
 **How do I get a refund for a payment?**  
-Log in at https://gigwindow.com and go to your user profile in the top right. In the subheader, click "Payments" and you can get a refund from there. 
+Log in at https://gigwindow.com and go to your user profile in the top right. In the subheader, click "Payments". You'll see a list of payments and you can get a refund there.
