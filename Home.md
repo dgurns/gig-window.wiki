@@ -6,5 +6,18 @@ Any member of the community is welcome to contribute. If you would like to add s
 
 # Common questions and answers
 
+## Watching shows
+
 **How do I get a refund for a payment?**  
 Log in at https://gigwindow.com and go to your user profile in the top right. In the subheader, click "Payments". You'll see a list of payments and you can get a refund there.
+
+## Broadcasting shows
+
+**What link should I send to my fans for viewing the show?**  
+Your GigWindow profile page - the one you see when you click on your username in the top right. It'll be in the format https://gigwindow.com/[your-custom-url]
+
+**How can I read the chats while I broadcast?**  
+Your chats appear on your GigWindow profile page to the right of the video. Just have this page open while you broadcast.
+- _If you're broadcasting from a phone or tablet:_ Keep your profile page open on another device and read the chats there
+- _If you're broadcasting from a laptop:_ Keep your profile page open in a browser tab and watch the  chats coming in
+- _Or, if you just want to focus on playing:_ Have a friend or assistant read out incoming chats to you during the show
