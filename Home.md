@@ -16,10 +16,10 @@ Log in at https://gigwindow.com and go to your user profile in the top right. In
 **What link should I send to my fans for viewing the show?**  
 Your GigWindow profile page - the one you see when you click on your username in the top right. It'll be in the format https://gigwindow.com/[your-custom-url]
 
-**What will fans see when they get to my page?
-- Before the show: They'll see a button to buy a ticket. It's "pay what you want" with a minimum of $1.
-- During the show: They'll get a 5 minute free preview and then will have to buy a ticket to continue watching.
-- After buying a ticket: They can watch the show and chat, and have an option to tip whenever they want. 
+**What will fans see when they get to my page?**
+- _Before the show:_ They'll see a button to buy a ticket. It's "pay what you want" with a minimum of $1.
+- _During the show:_ They'll get a 5 minute free preview and then will have to buy a ticket to continue watching.
+- _After buying a ticket:_ They can watch the show and chat, and have an option to tip whenever they want. 
 
 **How can I read the chats while I broadcast?**  
 Your chats appear on your GigWindow profile page to the right of the video. Just have this page open while you broadcast.
