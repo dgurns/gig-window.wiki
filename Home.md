@@ -14,7 +14,7 @@ Log in at https://gigwindow.com and go to your user profile in the top right. In
 ## Broadcasting shows
 
 **What link should I send to my fans for viewing the show?**  
-Your GigWindow profile page - the one you see when you click on your username in the top right. It'll be in the format https://gigwindow.com/[your-custom-url]
+Your GigWindow profile - https://gigwindow.com/[your-custom-url]. You can get there by clicking your username in the top right. If you want to change your custom URL, go to your profile and click "Edit profile".
 
 **What will fans see when they get to my page?**
 - _Before the show:_ They'll see a button to buy a ticket. It's "pay what you want" with a minimum of $1.
