@@ -26,3 +26,6 @@ Your chats appear on your GigWindow profile page to the right of the video. Just
 - _If you're broadcasting from a phone or tablet:_ Keep your profile page open on another device and read the chats there
 - _If you're broadcasting from a laptop:_ Keep your profile page open in a browser tab and watch the  chats coming in
 - _Or, if you just want to focus on playing:_ Have a friend or assistant read out incoming chats to you during the show
+
+**Can I broadcast a pre-recorded video or have live guests from another location?**  
+Yes! Check out [StreamYard](https://streamyard.com/), which although not free to use, lets you do all that stuff and more. We've seen people do some pretty impressive studio-style broadcasts via StreamYard. 
